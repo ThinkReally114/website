@@ -16,8 +16,8 @@
   font-weight: 500;
   white-space: nowrap;
   box-shadow: var(--shadow-lg);
-  backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
   pointer-events: none;
   opacity: 0;
   transition: opacity 160ms var(--ease-soft), transform 200ms var(--ease-spring);

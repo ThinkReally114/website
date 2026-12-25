@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import GraphField from '../components/layout/GraphField';
 import GlareHover from '../components/ui/GlareHover';
 import ProfileCard from '../components/ui/ProfileCard';
 import Reveal from '../components/ui/Reveal';
@@ -59,6 +60,7 @@ export default function HomePage() {
   return (
     <div className="page home">
       <section className="hero">
+        <GraphField className="hero-globe" />
         <Reveal>
           <div className="hero-stage">
             <div className="hero-copy">

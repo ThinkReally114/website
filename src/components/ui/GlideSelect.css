@@ -15,8 +15,8 @@
   color: var(--text);
   font-size: 13px;
   font-weight: 600;
-  backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   transition: background var(--duration-fast) var(--ease-soft), border-color var(--duration-fast) var(--ease-soft);
 }
 
@@ -49,8 +49,8 @@
   background: color-mix(in srgb, var(--bg-soft) 88%, transparent);
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-lg);
-  backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
   animation: glide-pop-in 220ms var(--ease-spring);
 }
 

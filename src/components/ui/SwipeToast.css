@@ -9,8 +9,8 @@
   background: color-mix(in srgb, var(--bg-soft) 86%, transparent);
   border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-lg);
-  backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
   transform: translate(-50%, 0);
   animation: toast-in 380ms var(--ease-spring);
   transition: transform 340ms var(--ease-spring), opacity 240ms var(--ease-soft);

@@ -11,8 +11,8 @@
   position: absolute;
   inset: 0 0 -20px;
   background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 82%, transparent), transparent);
-  backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
   -webkit-mask-image: linear-gradient(to bottom, #000 42%, transparent);
   mask-image: linear-gradient(to bottom, #000 42%, transparent);
   pointer-events: none;

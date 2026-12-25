@@ -137,10 +137,21 @@ const lastUserText = (body) => {
   return '';
 };
 
+const pick = (list) => list[Math.floor(Math.random() * list.length)];
+
+const GREETINGS = [
+  (model) => `Hello, I'm ${model}. What shall we do today? I can handle all kinds of coding work.`,
+  (model) => `Hi there! ${model} here. Ready when you are — what are we building?`,
+  (model) => `Hey, it's ${model}. Drop a task and I'll take a look.`,
+  (model) => `Good to see you. ${model} at your service. Where should we start?`,
+  (model) => `Hello from ${model}. Ask me anything code-related, big or small.`,
+  (model) => `Yo! ${model} online. Got a bug to squash or a feature to ship?`
+];
+
 const answerFor = (body, model) => {
   const text = lastUserText(body);
   if (/\bhello\b/i.test(text) || text.includes('你好')) {
-    return `Hello, I'm ${model}. What shall we do today? I can handle all kinds of coding work.`;
+    return pick(GREETINGS)(model);
   }
   return RELAY_ANSWER;
 };

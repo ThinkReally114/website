@@ -10,6 +10,8 @@
 }
 
 .hero-stage {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -34,18 +36,6 @@
 .hero-card .profile-card {
   width: fit-content;
   max-width: min(400px, 90vw);
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: -40px -20% auto;
-  height: 100%;
-  background-image: radial-gradient(circle, var(--dot) 1px, transparent 1px);
-  background-size: 22px 22px;
-  -webkit-mask-image: radial-gradient(ellipse 62% 40% at 50% 47%, #000 26%, transparent 74%);
-  mask-image: radial-gradient(ellipse 62% 40% at 50% 47%, #000 26%, transparent 74%);
-  pointer-events: none;
 }
 
 .hero-name {

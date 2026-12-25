@@ -2,7 +2,6 @@ import { useLayoutEffect, useRef, useState } from 'react';
 import { Navigate, Route, Routes, useLocation, type Location } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import TopBar from './components/layout/TopBar';
-import WaveBackground from './components/layout/WaveBackground';
 import CookieConsent from './components/layout/CookieConsent';
 import HomePage from './pages/HomePage';
 import BlogPage from './pages/BlogPage';
@@ -66,7 +65,6 @@ export default function App() {
 
   return (
     <div className="app-root">
-      <WaveBackground />
       <button type="button" className="skip-link" onClick={skipToContent}>
         {t('nav.home')}
       </button>

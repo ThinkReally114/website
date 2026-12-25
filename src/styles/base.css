@@ -159,8 +159,8 @@ button {
   border-radius: var(--radius-lg);
   background: var(--surface);
   border: 1px solid var(--border);
-  backdrop-filter: blur(24px) saturate(150%);
   -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(150%);
   box-shadow: var(--shadow-sm);
 }
 
